@@ -1,0 +1,44 @@
+# Keil / build
+T5L2/obj/
+T5L2/Listings/
+T5L2/build_log.txt
+T5L2/*.bak
+T5L2/**/*.obj
+T5L2/**/*.lst
+T5L2/**/*.build_log.htm
+T5L2/**/*.__i
+T5L2/**/*.lnp
+T5L2/T5L51.uvgui.*
+T5L2/_proto_extract/
+*.o
+*.d
+*.exe
+
+# Keep flashable firmware bins
+!T5L2/Download/T5L51.bin
+!high_resolution/DWIN_SET/T5L51.bin
+
+# Large archives / design sources
+Thermostat.7z
+*.psd
+*.ai
+*.pdf
+
+# Nested git / reference dumps
+原屏代码 可参考/
+**/TMP.psd
+
+# OS / IDE
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+*.user
+*.uvguix.*
+
+# Secrets
+.env
+.env.*
+credentials.json
+*.pem
+*.key
